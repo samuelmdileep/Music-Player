@@ -1,16 +1,62 @@
-# music_player_v2
+# 🎵 Music Player App
 
-A new Flutter project.
+A simple and efficient **Flutter-based Music Player** that allows users to browse, organize, and play audio files from local storage.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+* 📂 Browse music from device storage
+* 📁 Folder-based organization
+* ▶️ Play / Pause / Seek functionality
+* ⏩ Track position & duration tracking
+* 🔊 Clean and responsive UI
+* ⚡ Lightweight and fast performance
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+
+* **Flutter**
+* **Dart**
+* Local storage file access
+
+---
+
+## 📸 Screenshots
+
+*(Add screenshots here)*
+
+---
+
+## 📦 Installation
+
+```bash
+git clone https://github.com/samuelmdileep/Music-Player.git
+cd Music-Player
+flutter pub get
+flutter run
+```
+
+---
+
+## 📌 Future Improvements
+
+* 🎚️ Equalizer integration
+* 🔁 Playlist support
+* ❤️ Favorites system
+* 🌙 Dark mode enhancements
+
+---
+
+## 👨‍💻 Author
+
+**Samuel M Dileep**
+
+* GitHub: https://github.com/samuelmdileep
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
