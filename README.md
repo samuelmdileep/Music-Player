@@ -25,7 +25,8 @@ A simple and efficient **Flutter-based Music Player** that allows users to brows
 
 ## 📸 Screenshots
 
-*(Add screenshots here)*
+![pic](https://github.com/user-attachments/assets/2d1ce483-9de0-4909-9f2c-d3e515f7d9a4)
+
 
 ---
 
